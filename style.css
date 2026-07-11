@@ -1,0 +1,762 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Manrope", sans-serif;
+}
+
+.wrap{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.homePage{
+    width: 100%;
+    min-height: 100vh;
+    background-color: coral;
+
+}
+.header{
+    width: 100%;
+    height: 10vh;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+}
+.logo img{
+    width: 55px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo p{
+    margin-left: 10px;
+}
+
+
+
+select{
+    border: none;
+    outline: none;
+}
+
+
+.nav span{
+    margin-left: 30px;
+}
+
+.controls{
+    display: flex;
+    align-items: center;
+}
+.controls select{
+    margin: 0px 30px;
+}
+
+.controls button{
+    background-color: #1333a3;
+    color: #fff;
+    border: none;
+    outline: none;
+    padding: 5px 20px;
+    border-radius:12px ;
+    font-size: 16px;
+    cursor: pointer;
+}
+.controlsitem{
+    font-size: 24px;
+}
+
+
+
+
+.homePageContainer{
+    width: 100%;
+    height: 90vh;
+    background-color: #ECF3FB;
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+    padding: 0px 100px;
+}
+
+
+.homePageContainer_card{
+    width: 50%;
+    height: 80vh;
+    background-color: #fff;
+    border-radius: 32px;
+    margin: 20px;
+}
+
+.girl{
+    background-image: url(./img/girl.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.homePageContainer_card{
+    display: flex;
+    align-items: left;
+    color: #fff;
+    background-color: cornflowerblue;
+    justify-content: space-around;
+    flex-direction: column;
+    padding-left: 50px;
+}
+.homePageContainer_card button{
+    background-color: #fff;
+    color: black;
+    border: none;
+    outline: none;
+    width: 250px;
+    height: 50px;
+    border-radius: 18px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+.page2{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ECF3FB;
+}
+.text{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.container2{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    padding: 0 100px;
+    flex-direction: column;
+}
+
+.card1{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between ;
+    align-items: center;
+
+}
+
+
+
+.page2cont1{
+    width: 50%;
+    height: 29vh;
+    background-color: #fff;
+    border-radius: 32px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: left;
+    flex-direction: column;
+    padding-left: 50px;
+
+}
+.page2cont2{
+     width: 50%;
+    height: 29vh;
+    background-color: #fff;
+    border-radius: 32px;
+    margin: 20px;
+}
+.netflix{
+    background-image: url(./img/netflix.png);
+    background-size:500px;
+    background-position: center;
+}
+.page2cont1 button{
+    width: 200px;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-radius: 24px;
+    color: #fff;
+    background-color: #1333a3;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card2{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between ;
+    align-items: center;
+
+}
+
+
+
+.page2cont3{
+    width: 50%;
+    height: 29vh;
+    background-color: #fff;
+    border-radius: 32px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: left;
+    flex-direction: column;
+    padding-left: 50px;
+
+}
+.page2cont4{
+     width: 50%;
+    height: 29vh;
+    background-color: #fff;
+    border-radius: 32px;
+    margin: 20px;
+}
+.spotify{
+    background-image: url(./img/spotify.png);
+    background-size:cover;
+    background-position: center;
+}
+.page2cont3 button{
+    width: 200px;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-radius: 24px;
+    color: #fff;
+    background-color: #1333a3;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card3{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between ;
+    align-items: center;
+
+}
+
+
+
+.page2cont5{
+    width: 50%;
+    height: 29vh;
+    background-color: #fff;
+    border-radius: 32px;
+    margin: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: left;
+    flex-direction: column;
+    padding-left: 50px;
+
+}
+.page2cont6{
+     width: 50%;
+    height: 29vh;
+    background-color: #fff;
+    border-radius: 32px;
+    margin: 20px;
+    
+
+    
+}
+
+.YouTube{
+    background-image: url(./img/b780236e54468982b096feb4d0bca66f76c30d1b.png);
+    background-size:279px 62px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color:#E1DCEB;
+    
+}
+
+.page2cont5 button{
+    width: 200px;
+    height: 40px;
+    border: none;
+    outline: none;
+    border-radius: 24px;
+    color: #fff;
+    background-color:#1333a3;
+    cursor: pointer;
+}
+
+
+.page3{
+    width: 100%;
+    height: 100vh;
+    background-color:#ECF3FB;
+
+}
+.text2{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+}
+.top{
+    width:100% ;
+    height: 40vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 90px;
+    padding-right: 100px;
+}
+.box1{
+    width: 30%;
+    height: 40vh;
+    background-color: #fff;
+    margin: 10px;
+    border-radius: 32px;
+    display: flex;
+    justify-content: center;
+    align-items:left;
+    padding: 50px;
+    flex-direction: column;
+
+}
+.box2{
+     width: 30%;
+    height: 40vh;
+    background-color: #fff;
+    margin: 10px;
+    border-radius: 32px;
+    display: flex;
+    justify-content: center;
+    align-items:left;
+    padding: 50px;
+    flex-direction: column;
+
+}
+.box3{
+     width: 30%;
+    height: 40vh;
+    background-color: #fff;
+    margin: 10px;
+    border-radius: 32px;
+    display: flex;
+    justify-content: center;
+    align-items:left;
+    padding: 50px;
+    flex-direction: column;
+
+}
+
+.bels{
+    background-image: url(./img/bels.png);
+    background-size: 173px 173px;
+    background-position:right top;
+    background-repeat: no-repeat;
+}
+
+
+
+.massange{
+    background-image: url(./img/masange.png);
+    background-size: 185px 185px;
+    background-position: top right;
+    background-repeat: no-repeat;
+}
+
+
+.hlop{
+    background-image: url(./img/hlop.png);
+    background-size: 185px 175px;
+    background-position: top right;
+    background-repeat: no-repeat;
+}
+
+
+
+
+
+
+
+.bottom{
+    width: 100%;
+    height: 32vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 90px;
+    padding-right: 100px;
+}
+.botbox{
+    width: 100%;
+    height: 25vh;
+    background-color: #1333a3;
+    border-radius: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    flex-direction: row;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.botboxcont{
+    width:30%;
+    height: 15vh;
+    background-color: #fff;
+    color: black;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+.botboxcont a{
+    text-decoration: none;
+
+}
+
+
+
+
+
+
+
+.page4{
+    width: 100%;
+    height: 100vh;
+    background-color: #ECF3FB;
+}
+.toptext{
+    width: 100%;
+    height: 10vh;
+    text-align: center;
+}
+.contbox{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    padding:100px 100px;
+}
+
+.girl2{
+    background-image: url(./img/girl2.png);
+    background-position: center;
+    background-size: 85%;
+    background-repeat: no-repeat;
+}
+.conter{
+
+    width: 49%;
+    height: 70vh;
+    background-color: #fff;
+    border-radius: 32px;
+    
+
+}
+
+
+
+.minilogo{
+    background-image: url(./img/logo.png);
+    background-size: 150px 150px;
+    background-position: 10% 10%;
+    background-repeat: no-repeat;
+
+}
+
+.contero{
+    width: 49%;
+    height: 70vh;
+    background-color: #fff;
+    border-radius: 32px;
+    display: flex;
+    align-items: end;
+    justify-content: start;
+    padding: 150px 70px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.page5{
+    width: 100%;
+    height: 100vh;
+    background-color:#ECF3FB;
+
+   
+    
+}
+.toptext2{
+    width: 100%;
+    height: 10vh;
+    text-align: center;
+    padding-left: 50px;
+}
+
+.korobki{
+    width: 100%;
+    height: 90vh;
+    padding-left: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline ;
+    flex-direction: column;
+}
+
+.korob{
+    width: 95%;
+    height: 13vh;
+    background-color: #fff;
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 30px;
+    padding-left: 30px;
+    
+}
+.korob button{
+    border-radius: 16px;
+    border: none;
+    cursor: pointer;
+}
+.korobb{
+    width: 95%;
+    height: 17vh;
+    background-color: #fff;
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+
+
+}
+.korobtext{
+    display: flex;
+    flex-direction: column;
+}
+.korobb button{
+    border: none;
+    border-radius: 16px;
+}
+.supbot button{
+    width: 200px;
+    height: 50px;
+    background-color: #333333;
+    color:#fff;
+    border-radius: 16px;
+    cursor:pointer;
+
+}
+.supbot{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 50px;
+
+}
+
+
+
+
+
+.page6{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ECF3FB;
+    
+}               
+hr{
+    width: 100%;
+    height: 5vh;
+}
+.topbox{
+    width: 100%;
+    height: 30vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 70px;
+    padding-right: 70px;
+
+
+}     
+.regbut{
+    width: 100%;
+    height: 20vh;
+    background-color: #1333a3;
+    border-radius: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 80px;
+
+
+
+}
+.regbuttext{
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    flex-direction: column;
+    padding-left: 30px;
+    padding-top: 50px;
+    padding-bottom: 40px;
+    color: #fff;
+}
+.regbutton{
+    width: 420px;
+    height: 70px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 18px;
+}
+
+.bottombox{
+    width: 100%;
+    height: 40vh;
+    background-color: #1333a3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottomwrap{
+    width: 95%;
+    height: 39vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+.TopBottWrap{
+    width: 95%;
+    height: 30vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.korobka1{
+    width: 24%;
+    height: 29vh;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+
+
+
+.botlogo{
+    background-image: url(./img/botlogo.png);
+    background-position: top left;
+    background-size: 200px;
+    background-repeat: no-repeat;
+}
+.korobka{
+    width: 24%;
+    height: 29vh;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    flex-direction: column;
+}
+
+.korobka2{
+     width: 24%;
+    height: 29vh;
+    color: #fff;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+.media{
+    background-image: url(./img/socialmedia.png);
+    background-size: 80px;
+    background-repeat: no-repeat;
+    background-position: top right;
+}
+
+.korobka2 select{
+    border: none;
+    background-color:#1333a3;
+    color: #fff;
+}
+.LowBottWrap{
+    width: 95%;
+    height: 35vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: #fff;
+}
